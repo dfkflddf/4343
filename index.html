@@ -1,0 +1,1684 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>علي الأدوية الزراعية - متجرك الزراعي المتكامل | أدوية زراعية، بذور، معدات</title>
+    <meta name="description" content="متجر علي الأدوية الزراعية - أفضل الحلول الزراعية، مبيدات، أسمدة، بذور، معدات ري. شحن مجاني لجميع أنحاء البلاد">
+    <meta name="keywords" content="أدوية زراعية, مبيدات, أسمدة, بذور, معدات ري, زراعة, منتجات زراعية">
+    <meta name="author" content="علي الأدوية الزراعية">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="علي الأدوية الزراعية - متجرك الزراعي المتكامل">
+    <meta property="og:description" content="أفضل الحلول الزراعية، مبيدات، أسمدة، بذور، معدات ري">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://images.unsplash.com/1500382017468-9049fed747ef?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80">
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#2E7D32">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="apple-touch-icon" href="icons/icon-192x192.png">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Store",
+        "name": "علي الأدوية الزراعية",
+        "description": "متجر متكامل للأدوية الزراعية والمستلزمات الزراعية",
+        "url": "https://dfkflddf.github.io/555/",
+        "telephone": "+966-0123456789",
+        "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "SA"
+        },
+        "openingHours": "Mo-Su 08:00-22:00"
+    }
+    </script>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        :root {
+            --primary: #2E7D32;
+            --primary-light: #4CAF50;
+            --secondary: #FF9800;
+            --dark: #1B5E20;
+            --light: #F1F8E9;
+            --text: #333333;
+            --text-light: #757575;
+            --white: #FFFFFF;
+            --shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            --gradient: linear-gradient(135deg, #2E7D32, #4CAF50);
+        }
+        
+        body {
+            background-color: #f8f9fa;
+            color: var(--text);
+            padding-bottom: 70px;
+        }
+        
+        .header {
+            background: var(--gradient);
+            color: var(--white);
+            padding: 15px;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: var(--shadow);
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo i {
+            margin-left: 8px;
+            font-size: 1.5rem;
+        }
+        
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.2;
+        }
+        
+        .logo-main {
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+        
+        .logo-sub {
+            font-size: 0.7rem;
+            opacity: 0.9;
+        }
+        
+        .header-actions {
+            display: flex;
+            gap: 15px;
+        }
+        
+        .header-icon {
+            position: relative;
+            cursor: pointer;
+        }
+        
+        .notification-badge {
+            background: var(--secondary);
+            color: white;
+            border-radius: 50%;
+            width: 16px;
+            height: 16px;
+            font-size: 0.6rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: absolute;
+            top: -5px;
+            left: -5px;
+        }
+        
+        .container {
+            margin-top: 70px;
+            padding: 15px;
+        }
+        
+        .page {
+            display: none;
+        }
+        
+        .page.active {
+            display: block;
+        }
+        
+        .search-bar {
+            background: var(--white);
+            border-radius: 25px;
+            padding: 12px 20px;
+            margin: 10px 0 20px;
+            display: flex;
+            align-items: center;
+            box-shadow: var(--shadow);
+            border: 1px solid #e0e0e0;
+        }
+        
+        .search-bar input {
+            border: none;
+            outline: none;
+            width: 100%;
+            margin-right: 10px;
+            font-size: 1rem;
+            background: transparent;
+        }
+        
+        .search-icon {
+            cursor: pointer;
+        }
+        
+        .search-results {
+            background: white;
+            border-radius: 10px;
+            margin-top: 10px;
+            box-shadow: var(--shadow);
+            max-height: 300px;
+            overflow-y: auto;
+            display: none;
+        }
+        
+        .search-result-item {
+            padding: 12px 15px;
+            border-bottom: 1px solid #eee;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .search-result-item:hover {
+            background: #f5f5f5;
+        }
+        
+        .search-result-item:last-child {
+            border-bottom: none;
+        }
+        
+        .banner {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/1500382017468-9049fed747ef?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');
+            background-size: cover;
+            height: 150px;
+            border-radius: 15px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding: 20px;
+            color: white;
+            margin-bottom: 20px;
+            box-shadow: var(--shadow);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .banner::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0,0 L100,0 L100,100 Z" fill="rgba(255,255,255,0.1)"/></svg>');
+            background-size: cover;
+        }
+        
+        .banner h2 {
+            font-size: 1.5rem;
+            margin-bottom: 5px;
+            position: relative;
+        }
+        
+        .banner p {
+            position: relative;
+        }
+        
+        .section-title {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 25px 0 15px;
+        }
+        
+        .section-title h2 {
+            font-size: 1.3rem;
+            color: var(--dark);
+            position: relative;
+            padding-right: 15px;
+        }
+        
+        .section-title h2::before {
+            content: "";
+            position: absolute;
+            right: 0;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: var(--primary);
+            border-radius: 2px;
+        }
+        
+        .see-all {
+            color: var(--primary);
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            cursor: pointer;
+        }
+        
+        .categories {
+            display: flex;
+            overflow-x: auto;
+            margin: 15px 0;
+            padding-bottom: 10px;
+            gap: 12px;
+        }
+        
+        .categories::-webkit-scrollbar {
+            display: none;
+        }
+        
+        .category {
+            background: var(--white);
+            border-radius: 15px;
+            padding: 15px;
+            text-align: center;
+            min-width: 100px;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s, box-shadow 0.3s;
+            cursor: pointer;
+        }
+        
+        .category:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        }
+        
+        .category-icon {
+            background: var(--light);
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 10px;
+            color: var(--primary);
+            font-size: 1.2rem;
+            transition: all 0.3s;
+        }
+        
+        .category.active {
+            background: var(--gradient);
+            color: var(--white);
+        }
+        
+        .category.active .category-icon {
+            background: rgba(255,255,255,0.2);
+            color: var(--white);
+        }
+        
+        .products {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin-top: 10px;
+        }
+        
+        .product-card {
+            background: var(--white);
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative;
+            cursor: pointer;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+        }
+        
+        .product-image {
+            height: 150px;
+            background-color: #f5f5f5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .product-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .product-badge {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background: var(--secondary);
+            color: white;
+            padding: 3px 8px;
+            border-radius: 10px;
+            font-size: 0.7rem;
+            font-weight: bold;
+        }
+        
+        .product-info {
+            padding: 15px;
+        }
+        
+        .product-title {
+            font-size: 1rem;
+            margin-bottom: 5px;
+            height: 40px;
+            overflow: hidden;
+            line-height: 1.3;
+        }
+        
+        .product-price {
+            color: var(--primary);
+            font-weight: bold;
+            margin: 5px 0;
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .old-price {
+            text-decoration: line-through;
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+        
+        .product-rating {
+            color: #FFC107;
+            margin: 5px 0;
+            font-size: 0.9rem;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .rating-count {
+            color: var(--text-light);
+            font-size: 0.8rem;
+        }
+        
+        .product-stock {
+            font-size: 0.8rem;
+            color: var(--text-light);
+            margin: 5px 0;
+        }
+        
+        .stock-low {
+            color: #f44336;
+            font-weight: bold;
+        }
+        
+        .add-to-cart {
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            padding: 10px;
+            border-radius: 8px;
+            width: 100%;
+            margin-top: 10px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        
+        .add-to-cart:disabled {
+            background-color: #cccccc;
+            cursor: not-allowed;
+        }
+        
+        .add-to-cart:hover:not(:disabled) {
+            background-color: var(--dark);
+        }
+        
+        /* صفحة تفاصيل المنتج */
+        .product-detail {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            margin-bottom: 20px;
+        }
+        
+        .product-detail-image {
+            height: 250px;
+            background-color: #f5f5f5;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .product-detail-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .product-detail-info {
+            padding: 20px;
+        }
+        
+        .product-detail-title {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            line-height: 1.4;
+        }
+        
+        .product-detail-description {
+            color: var(--text-light);
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+        
+        .quantity-selector {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .quantity-btn {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: var(--light);
+            border: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            cursor: pointer;
+        }
+        
+        .quantity-value {
+            font-size: 1.2rem;
+            font-weight: bold;
+            min-width: 30px;
+            text-align: center;
+        }
+        
+        .add-to-cart-large {
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            padding: 15px;
+            border-radius: 10px;
+            width: 100%;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            cursor: pointer;
+            transition: background 0.3s;
+            font-size: 1.1rem;
+            margin-top: 20px;
+        }
+        
+        .add-to-cart-large:disabled {
+            background-color: #cccccc;
+            cursor: not-allowed;
+        }
+        
+        .add-to-cart-large:hover:not(:disabled) {
+            background-color: var(--dark);
+        }
+        
+        /* صفحة السلة */
+        .cart-item {
+            background: white;
+            border-radius: 15px;
+            padding: 15px;
+            margin-bottom: 15px;
+            box-shadow: var(--shadow);
+            display: flex;
+            gap: 15px;
+        }
+        
+        .cart-item-image {
+            width: 80px;
+            height: 80px;
+            background: #f5f5f5;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        
+        .cart-item-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .cart-item-details {
+            flex: 1;
+        }
+        
+        .cart-item-title {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        
+        .cart-item-price {
+            color: var(--primary);
+            font-weight: bold;
+        }
+        
+        .cart-summary {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            margin-top: 20px;
+            box-shadow: var(--shadow);
+        }
+        
+        .summary-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+        }
+        
+        .summary-total {
+            font-weight: bold;
+            font-size: 1.2rem;
+            border-top: 1px solid #eee;
+            padding-top: 10px;
+            margin-top: 10px;
+        }
+        
+        .checkout-btn {
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            padding: 15px;
+            border-radius: 10px;
+            width: 100%;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+            font-size: 1.1rem;
+            margin-top: 20px;
+        }
+        
+        .checkout-btn:hover {
+            background-color: var(--dark);
+        }
+        
+        .bottom-nav {
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+            background: var(--white);
+            display: flex;
+            justify-content: space-around;
+            padding: 12px 0;
+            box-shadow: 0 -2px 10px rgba(0,0,0,0.1);
+            z-index: 1000;
+        }
+        
+        .nav-item {
+            text-align: center;
+            color: var(--text-light);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            font-size: 0.8rem;
+            position: relative;
+            transition: color 0.3s;
+            cursor: pointer;
+        }
+        
+        .nav-item i {
+            font-size: 1.2rem;
+            margin-bottom: 4px;
+            transition: transform 0.3s;
+        }
+        
+        .nav-item.active {
+            color: var(--primary);
+        }
+        
+        .nav-item.active i {
+            transform: scale(1.1);
+        }
+        
+        .cart-badge {
+            background: var(--secondary);
+            color: white;
+            border-radius: 50%;
+            width: 18px;
+            height: 18px;
+            font-size: 0.7rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: absolute;
+            top: -5px;
+            right: 5px;
+        }
+        
+        /* تحسينات للشاشات الصغيرة */
+        @media (max-width: 360px) {
+            .products {
+                grid-template-columns: 1fr;
+            }
+            
+            .category {
+                min-width: 85px;
+                padding: 12px 8px;
+            }
+            
+            .category-icon {
+                width: 40px;
+                height: 40px;
+            }
+            
+            .logo-main {
+                font-size: 1rem;
+            }
+        }
+        
+        /* تحسينات للشاشات الكبيرة */
+        @media (min-width: 768px) {
+            .container {
+                max-width: 600px;
+                margin: 70px auto;
+            }
+        }
+        
+        /* تأثيرات للعناصر التفاعلية */
+        button, .category {
+            cursor: pointer;
+            user-select: none;
+        }
+        
+        /* رسوم متحركة بسيطة */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .product-card, .category {
+            animation: fadeIn 0.5s ease-out;
+        }
+        
+        /* تأثير النبض للإشعارات */
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+        
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+        
+        /* شريط التقدم */
+        .progress-bar {
+            height: 4px;
+            background: #e0e0e0;
+            border-radius: 2px;
+            margin: 10px 0;
+            overflow: hidden;
+        }
+        
+        .progress {
+            height: 100%;
+            background: var(--primary);
+            border-radius: 2px;
+            width: 70%;
+        }
+        
+        /* بطاقة الشحن المجاني */
+        .shipping-card {
+            background: var(--gradient);
+            color: white;
+            border-radius: 10px;
+            padding: 10px 15px;
+            margin: 15px 0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            box-shadow: var(--shadow);
+        }
+        
+        .shipping-card i {
+            font-size: 1.5rem;
+        }
+        
+        .shipping-text {
+            font-size: 0.9rem;
+        }
+        
+        /* صفحة الحساب */
+        .account-page {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            margin-top: 20px;
+            box-shadow: var(--shadow);
+        }
+        
+        .account-header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        
+        .account-avatar {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: var(--gradient);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 15px;
+            color: white;
+            font-size: 2rem;
+        }
+        
+        .account-menu {
+            list-style: none;
+        }
+        
+        .account-menu li {
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+        }
+        
+        .account-menu li:last-child {
+            border-bottom: none;
+        }
+        
+        .account-menu li i {
+            color: var(--text-light);
+        }
+        
+        .back-button {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 15px;
+            cursor: pointer;
+            color: var(--primary);
+            font-weight: bold;
+        }
+        
+        /* صفحة تسجيل الدخول */
+        .login-form {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: var(--shadow);
+        }
+        
+        .form-group {
+            margin-bottom: 15px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        
+        .form-group input, .form-group select, .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+        
+        .file-upload {
+            position: relative;
+            overflow: hidden;
+            display: inline-block;
+            width: 100%;
+        }
+        
+        .file-upload input[type="file"] {
+            position: absolute;
+            left: 0;
+            top: 0;
+            opacity: 0;
+            width: 100%;
+            height: 100%;
+            cursor: pointer;
+        }
+        
+        .file-upload-label {
+            display: block;
+            padding: 12px;
+            background: #f5f5f5;
+            border: 1px dashed #ddd;
+            border-radius: 8px;
+            text-align: center;
+            cursor: pointer;
+        }
+        
+        .file-upload-label:hover {
+            background: #e9e9e9;
+        }
+        
+        .image-preview {
+            margin-top: 10px;
+            text-align: center;
+        }
+        
+        .image-preview img {
+            max-width: 100%;
+            max-height: 200px;
+            border-radius: 8px;
+        }
+        
+        .login-btn {
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 8px;
+            width: 100%;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+            font-size: 1rem;
+            margin-top: 10px;
+        }
+        
+        .login-btn:hover {
+            background-color: var(--dark);
+        }
+        
+        .register-link {
+            text-align: center;
+            margin-top: 15px;
+        }
+        
+        .register-link a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        /* صفحة إدارة المنتجات */
+        .admin-panel {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: var(--shadow);
+        }
+        
+        .admin-actions {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+        
+        .admin-btn {
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+            flex: 1;
+        }
+        
+        .admin-btn:hover {
+            background-color: var(--dark);
+        }
+        
+        .admin-btn.secondary {
+            background-color: #6c757d;
+        }
+        
+        .admin-btn.secondary:hover {
+            background-color: #5a6268;
+        }
+        
+        .products-list {
+            margin-top: 20px;
+        }
+        
+        .product-item {
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .product-item:last-child {
+            border-bottom: none;
+        }
+        
+        .product-actions {
+            display: flex;
+            gap: 10px;
+        }
+        
+        .action-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        
+        .edit-btn {
+            color: var(--primary);
+        }
+        
+        .delete-btn {
+            color: #dc3545;
+        }
+        
+        /* نماذج الإدارة */
+        .admin-form {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: var(--shadow);
+            margin-top: 20px;
+        }
+        
+        .form-title {
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .form-actions {
+            display: flex;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        
+        .user-management {
+            margin-top: 20px;
+        }
+        
+        .user-item {
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .user-item:last-child {
+            border-bottom: none;
+        }
+        
+        .user-role {
+            background: var(--light);
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+        }
+        
+        .role-admin {
+            background: #ffcdd2;
+            color: #c62828;
+        }
+        
+        .role-seller {
+            background: #fff3e0;
+            color: #ef6c00;
+        }
+        
+        .role-user {
+            background: #e8f5e9;
+            color: #2e7d32;
+        }
+        
+        /* إضافة أنماط جديدة للإنترانت والمالك */
+        .connection-status {
+            position: fixed;
+            top: 70px;
+            left: 10px;
+            background: #4CAF50;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            z-index: 999;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        
+        .connection-status.offline {
+            background: #f44336;
+        }
+        
+        .owner-badge {
+            background: #FF9800;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-size: 0.7rem;
+            margin-right: 5px;
+        }
+        
+        .role-owner {
+            background: #fff3e0;
+            color: #ef6c00;
+        }
+        
+        .sync-indicator {
+            position: fixed;
+            bottom: 70px;
+            left: 10px;
+            background: rgba(0,0,0,0.7);
+            color: white;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            z-index: 999;
+            display: none;
+        }
+        
+        .no-products {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--text-light);
+        }
+        
+        .no-products i {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            color: #ddd;
+        }
+        
+        /* أنماط جديدة للمزامنة */
+        .sync-queue {
+            position: fixed;
+            bottom: 70px;
+            right: 10px;
+            background: rgba(0,0,0,0.7);
+            color: white;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            z-index: 999;
+            display: none;
+        }
+        
+        .pending-changes {
+            background: #ff9800;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-size: 0.7rem;
+            margin-right: 5px;
+        }
+        
+        .sync-success {
+            background: #4CAF50;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-size: 0.7rem;
+            margin-right: 5px;
+        }
+        
+        .sync-error {
+            background: #f44336;
+            color: white;
+            padding: 2px 8px;
+            border-radius: 10px;
+            font-size: 0.7rem;
+            margin-right: 5px;
+        }
+        
+        .offline-mode {
+            background: #ff9800;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            margin: 10px 0;
+            text-align: center;
+        }
+        
+        .toast {
+            position: fixed;
+            bottom: 80px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(0,0,0,0.8);
+            color: white;
+            padding: 12px 20px;
+            border-radius: 25px;
+            z-index: 10000;
+            font-size: 0.9rem;
+            transition: opacity 0.3s;
+            opacity: 0;
+        }
+        
+        .stock-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin: 10px 0;
+        }
+        
+        .stock-status {
+            font-size: 0.8rem;
+            padding: 3px 8px;
+            border-radius: 10px;
+        }
+        
+        .in-stock {
+            background: #e8f5e9;
+            color: #2e7d32;
+        }
+        
+        .low-stock {
+            background: #fff3e0;
+            color: #ef6c00;
+        }
+        
+        .out-of-stock {
+            background: #ffebee;
+            color: #c62828;
+        }
+        
+        .live-update {
+            position: fixed;
+            top: 70px;
+            right: 10px;
+            background: #2196F3;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            z-index: 999;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            animation: slideIn 0.5s ease-out;
+        }
+        
+        @keyframes slideIn {
+            from { transform: translateX(100%); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+
+        /* تحسينات PWA */
+        .install-prompt {
+            position: fixed;
+            bottom: 80px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--gradient);
+            color: white;
+            padding: 15px 20px;
+            border-radius: 25px;
+            box-shadow: var(--shadow);
+            z-index: 10001;
+            display: none;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .install-prompt button {
+            background: white;
+            color: var(--primary);
+            border: none;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .pwa-features {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            margin: 20px 0;
+            box-shadow: var(--shadow);
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 10px;
+            padding: 10px;
+            border-radius: 8px;
+            background: var(--light);
+        }
+
+        .feature-item i {
+            color: var(--primary);
+        }
+    </style>
+</head>
+<body>
+    <!-- شريط العنوان -->
+    <div class="header">
+        <div class="logo">
+            <i class="fas fa-leaf"></i>
+            <div class="logo-text">
+                <div class="logo-main">علي الأدوية الزراعية</div>
+                <div class="logo-sub">متجرك الزراعي المتكامل</div>
+            </div>
+        </div>
+        <div class="header-actions">
+            <div class="header-icon">
+                <i class="fas fa-bell"></i>
+                <div class="notification-badge pulse" id="notification-badge">0</div>
+            </div>
+            <div class="header-icon" id="account-icon">
+                <i class="fas fa-user"></i>
+            </div>
+        </div>
+    </div>
+    
+    <!-- مؤشر حالة الاتصال -->
+    <div class="connection-status" id="connection-status">
+        <i class="fas fa-wifi"></i>
+        <span>متصل بالإنترنت</span>
+    </div>
+    
+    <!-- مؤشر التحديث المباشر -->
+    <div class="live-update" id="live-update" style="display: none;">
+        <i class="fas fa-sync-alt"></i>
+        <span>جاري تحديث البيانات...</span>
+    </div>
+
+    <!-- تثبيت التطبيق -->
+    <div class="install-prompt" id="install-prompt">
+        <i class="fas fa-download"></i>
+        <span>تثبيت التطبيق لتجربة أفضل</span>
+        <button id="install-btn">تثبيت</button>
+        <button id="cancel-install" style="background: transparent; color: white;">✕</button>
+    </div>
+    
+    <!-- المحتوى الرئيسي -->
+    <div class="container">
+        <!-- الصفحة الرئيسية -->
+        <div class="page active" id="home-page">
+            <!-- شريط البحث -->
+            <div class="search-bar">
+                <input type="text" id="search-input" placeholder="ابحث عن أدوية زراعية، بذور، معدات...">
+                <i class="fas fa-search search-icon" id="search-icon"></i>
+            </div>
+            
+            <!-- نتائج البحث -->
+            <div class="search-results" id="search-results">
+                <!-- سيتم تعبئتها ديناميكياً -->
+            </div>
+            
+            <!-- بانر العروض -->
+            <div class="banner">
+                <h2>عروض الموسم الجديد</h2>
+                <p>خصم يصل إلى 30% على المبيدات والأسمدة</p>
+            </div>
+            
+            <!-- شريط الشحن المجاني -->
+            <div class="shipping-card">
+                <i class="fas fa-shipping-fast"></i>
+                <div class="shipping-text">شحن مجاني للطلبات فوق 50000 دينار</div>
+            </div>
+
+            <!-- ميزات PWA -->
+            <div class="pwa-features">
+                <h3 style="margin-bottom: 15px; color: var(--dark);">تطبيق ويب متقدم</h3>
+                <div class="feature-item">
+                    <i class="fas fa-bolt"></i>
+                    <span>تحميل فوري وسريع</span>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-wifi-slash"></i>
+                    <span>عمل دون اتصال بالإنترنت</span>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-mobile-alt"></i>
+                    <span>تجربة مثل التطبيق الأصلي</span>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-bell"></i>
+                    <span>إشعارات فورية للتحديثات</span>
+                </div>
+            </div>
+            
+            <!-- الأقسام -->
+            <div class="section-title">
+                <h2>الأقسام</h2>
+                <span class="see-all" id="see-all-categories">عرض الكل <i class="fas fa-chevron-left"></i></span>
+            </div>
+            <div class="categories">
+                <div class="category active" data-category="all">
+                    <div class="category-icon">
+                        <i class="fas fa-th-large"></i>
+                    </div>
+                    <span>الكل</span>
+                </div>
+                <div class="category" data-category="pesticides">
+                    <div class="category-icon">
+                        <i class="fas fa-spray-can"></i>
+                    </div>
+                    <span>مبيدات</span>
+                </div>
+                <div class="category" data-category="fertilizers">
+                    <div class="category-icon">
+                        <i class="fas fa-vial"></i>
+                    </div>
+                    <span>أسمدة</span>
+                </div>
+                <div class="category" data-category="seeds">
+                    <div class="category-icon">
+                        <i class="fas fa-seedling"></i>
+                    </div>
+                    <span>بذور</span>
+                </div>
+                <div class="category" data-category="irrigation">
+                    <div class="category-icon">
+                        <i class="fas fa-tint"></i>
+                    </div>
+                    <span>مستلزمات ري</span>
+                </div>
+                <div class="category" data-category="protection">
+                    <div class="category-icon">
+                        <i class="fas fa-user-shield"></i>
+                    </div>
+                    <span>معدات وقاية</span>
+                </div>
+            </div>
+            
+            <!-- المنتجات المميزة -->
+            <div class="section-title">
+                <h2>المنتجات الأكثر مبيعاً</h2>
+                <span class="see-all" id="see-all-products">عرض الكل <i class="fas fa-chevron-left"></i></span>
+            </div>
+            
+            <div class="products" id="products-container">
+                <!-- سيتم تعبئتها ديناميكياً -->
+            </div>
+            
+            <!-- شريط التقدم للشحن المجاني -->
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+            <div style="text-align: center; font-size: 0.8rem; color: var(--text-light); margin-bottom: 20px;">
+                أنت على بعد 15000 دينار للحصول على شحن مجاني
+            </div>
+        </div>
+        
+        <!-- باقي الصفحات تبقى كما هي -->
+        <!-- ... -->
+        
+    </div>
+    
+    <!-- شريط التنقل السفلي -->
+    <div class="bottom-nav">
+        <div class="nav-item active" data-page="home-page">
+            <i class="fas fa-home"></i>
+            <span>الرئيسية</span>
+        </div>
+        <div class="nav-item" data-page="categories-page">
+            <i class="fas fa-th-large"></i>
+            <span>الأقسام</span>
+        </div>
+        <div class="nav-item" data-page="cart-page">
+            <i class="fas fa-shopping-cart"></i>
+            <span>السلة</span>
+            <div class="cart-badge" id="cart-badge">0</div>
+        </div>
+        <div class="nav-item" data-page="account-page">
+            <i class="fas fa-user"></i>
+            <span>حسابي</span>
+        </div>
+    </div>
+
+    <!-- إضافة ملفات PWA -->
+    <script>
+        // تسجيل Service Worker لتطبيق PWA
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', function() {
+                navigator.serviceWorker.register('/sw.js')
+                    .then(function(registration) {
+                        console.log('ServiceWorker registration successful');
+                    })
+                    .catch(function(error) {
+                        console.log('ServiceWorker registration failed: ', error);
+                    });
+            });
+        }
+
+        // تثبيت التطبيق
+        let deferredPrompt;
+        const installPrompt = document.getElementById('install-prompt');
+        const installBtn = document.getElementById('install-btn');
+        const cancelInstall = document.getElementById('cancel-install');
+
+        window.addEventListener('beforeinstallprompt', (e) => {
+            e.preventDefault();
+            deferredPrompt = e;
+            installPrompt.style.display = 'flex';
+            
+            installBtn.addEventListener('click', () => {
+                installPrompt.style.display = 'none';
+                deferredPrompt.prompt();
+                deferredPrompt.userChoice.then((choiceResult) => {
+                    if (choiceResult.outcome === 'accepted') {
+                        console.log('User accepted the install prompt');
+                    }
+                    deferredPrompt = null;
+                });
+            });
+
+            cancelInstall.addEventListener('click', () => {
+                installPrompt.style.display = 'none';
+            });
+        });
+    </script>
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-auth-compat.js"></script>
+
+    <script>
+        // تكوين Firebase
+        const firebaseConfig = {
+            apiKey: "AIzaSyC4RV8Q3X2v5Q7Z8wY9bM6nJkL1pPqRsT0",
+            authDomain: "agro-store-dfkflddf.firebaseapp.com",
+            projectId: "agro-store-dfkflddf",
+            storageBucket: "agro-store-dfkflddf.appspot.com",
+            messagingSenderId: "123456789012",
+            appId: "1:123456789012:web:abcdef123456"
+        };
+
+        // تهيئة Firebase
+        firebase.initializeApp(firebaseConfig);
+        const db = firebase.firestore();
+        const auth = firebase.auth();
+
+        // البيانات المركزية المخزنة في localStorage كمخزن احتياطي
+        const CENTRAL_STORAGE_KEY = 'agroCentralData';
+        const SYNC_INTERVAL = 3000; // تحديث كل 3 ثواني
+        
+        // البيانات والمتغيرات العامة
+        let products = [];
+        let cart = [];
+        let currentUser = null;
+        let editingProductId = null;
+        let syncInterval;
+        let isOnline = true;
+        
+        // بيانات المستخدمين المسجلين
+        let users = [
+            {
+                id: 1,
+                name: "مالك النظام",
+                email: "flowhwhw4@gmail.com",
+                password: "10107311",
+                phone: "0123456789",
+                role: "owner",
+                createdAt: new Date().toISOString()
+            }
+        ];
+        
+        // تهيئة التطبيق
+        document.addEventListener('DOMContentLoaded', function() {
+            initializeApp();
+            setupEventListeners();
+            loadProducts();
+            updateCartBadge();
+            updateAccountInfo();
+            startFirebaseSync();
+            setupOfflineSupport();
+        });
+
+        // دعم العمل دون اتصال
+        function setupOfflineSupport() {
+            // تحديث حالة الاتصال
+            window.addEventListener('online', () => {
+                isOnline = true;
+                document.getElementById('connection-status').innerHTML = '<i class="fas fa-wifi"></i><span>متصل بالإنترنت</span>';
+                document.getElementById('connection-status').className = 'connection-status';
+                syncWithFirebase();
+            });
+
+            window.addEventListener('offline', () => {
+                isOnline = false;
+                document.getElementById('connection-status').innerHTML = '<i class="fas fa-wifi-slash"></i><span>غير متصل بالإنترنت</span>';
+                document.getElementById('connection-status').className = 'connection-status offline';
+            });
+        }
+
+        // مزامنة Firebase
+        function startFirebaseSync() {
+            // الاستماع للتحديثات في الوقت الحقيقي
+            db.collection('products').onSnapshot((snapshot) => {
+                const changes = snapshot.docChanges();
+                if (changes.length > 0) {
+                    showLiveUpdate();
+                    loadProductsFromFirebase();
+                }
+            }, (error) => {
+                console.error('Firebase sync error:', error);
+                // استخدام البيانات المحلية كنسخة احتياطية
+                loadProductsFromLocal();
+            });
+        }
+
+        // تحميل المنتجات من Firebase
+        async function loadProductsFromFirebase() {
+            try {
+                const snapshot = await db.collection('products').get();
+                products = snapshot.docs.map(doc => ({
+                    id: doc.id,
+                    ...doc.data()
+                }));
+                saveToLocalStorage();
+                loadProducts();
+            } catch (error) {
+                console.error('Error loading from Firebase:', error);
+                loadProductsFromLocal();
+            }
+        }
+
+        // تحميل المنتجات من التخزين المحلي
+        function loadProductsFromLocal() {
+            const localData = localStorage.getItem(CENTRAL_STORAGE_KEY);
+            if (localData) {
+                const data = JSON.parse(localData);
+                products = data.products || [];
+                loadProducts();
+            }
+        }
+
+        // حفظ إلى التخزين المحلي
+        function saveToLocalStorage() {
+            const data = {
+                products: products,
+                users: users,
+                lastUpdated: new Date().toISOString()
+            };
+            localStorage.setItem(CENTRAL_STORAGE_KEY, JSON.stringify(data));
+        }
+
+        // مزامنة مع Firebase
+        async function syncWithFirebase() {
+            if (!isOnline) return;
+
+            try {
+                // هنا يمكن إضافة منطق مزامنة البيانات المحلية مع Firebase
+                console.log('Syncing with Firebase...');
+            } catch (error) {
+                console.error('Sync error:', error);
+            }
+        }
+
+        // باقي الدوال تبقى كما هي مع تعديلات طفيفة
+        // ... (جميع الدوال السابقة)
+
+        // تحديث وظيفة حفظ المنتج للعمل مع Firebase
+        async function saveProductToFirebase(productData, isEdit = false) {
+            try {
+                if (isEdit) {
+                    await db.collection('products').doc(productData.id).update(productData);
+                } else {
+                    const docRef = await db.collection('products').add(productData);
+                    return docRef.id;
+                }
+                return true;
+            } catch (error) {
+                console.error('Error saving to Firebase:', error);
+                // حفظ محلي كنسخة احتياطية
+                saveProductLocally(productData, isEdit);
+                return false;
+            }
+        }
+
+        // حفظ محلي كنسخة احتياطية
+        function saveProductLocally(productData, isEdit) {
+            if (isEdit) {
+                const index = products.findIndex(p => p.id === productData.id);
+                if (index !== -1) {
+                    products[index] = productData;
+                }
+            } else {
+                products.push({
+                    ...productData,
+                    id: Date.now().toString()
+                });
+            }
+            saveToLocalStorage();
+        }
+
+    </script>
+</body>
+</html> <!-- أضف هذا في قسم <head> -->
+<link rel="manifest" href="data:application/json;base64,ewogICJuYW1lIjogIti52YXYqNmK2Kkg2KfZhNix2YrYryDZhNmE2KfYr9mK2YbYsyIsCiAgInNob3J0X25hbWUiOiAi2YTYp9in2K8g2YTYp9iv2YrZhtizIiwKICAiZGVzY3JpcHRpb24iOiAi2YTYp9in2K8g2YTYr9mK2YbYsyDZhNin2YTYsdiz2K8g2KfZhNix2YrYryDZhNin2YTZitip2KfYsyIsCiAgInN0YXJ0X3VybCI6ICIvIiwKICAiZGlzcGxheSI6ICJzdGFuZGFsb25lIiwKICAiYmFja2dyb3VuZF9jb2xvciI6ICIjMkU3RDMyIiwKICAidGhlbWVfY29sb3IiOiAiIzJFN0QzMiIsCiAgIm9yaWVudGF0aW9uIjogInBvcnRyYWl0Igp9">
